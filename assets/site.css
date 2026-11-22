@@ -299,6 +299,21 @@ p { margin: 0; }
 .foot-small { font-size: var(--t-small); color: var(--on-forest-muted); margin-top: 28px; border-top: 1px solid rgba(243, 238, 227, 0.16); padding-top: 18px; display: grid; gap: 4px; }
 @media (min-width: 800px) { .foot-grid { grid-template-columns: 200px repeat(3, minmax(0, 1fr)); } }
 
+/* Email sign-up (footer) */
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+.foot-signup { margin-top: 32px; border-top: 1px solid rgba(243, 238, 227, 0.16); padding-top: 28px; display: grid; gap: 18px; align-items: center; }
+.signup-title { font-size: 1.7rem; color: var(--cream); margin-bottom: 6px; }
+.foot-signup p { max-width: 34rem; }
+.signup-form { display: grid; gap: 10px; position: relative; }
+.signup-form input[type="email"], .signup-form input[type="text"] { min-height: 48px; padding: 0 14px; border-radius: 3px; border: 1px solid rgba(243, 238, 227, 0.45); background: rgba(243, 238, 227, 0.06); color: var(--cream); font: 400 1rem var(--body); width: 100%; min-width: 0; }
+.signup-form input::placeholder { color: var(--on-forest-muted); opacity: 1; }
+.signup-form .hp { position: absolute; left: -5000px; }
+.signup-form .btn { justify-self: start; white-space: nowrap; }
+@media (min-width: 800px) {
+  .foot-signup { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px; }
+  .signup-form { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; }
+}
+
 /* Mobile book bar */
 .mobile-bar {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
